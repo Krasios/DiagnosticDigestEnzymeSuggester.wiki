@@ -1,0 +1,3 @@
+Welcome to the DiagnosticDigestEnzymeSuggester wiki!
+
+This project was inspired by Cal Poly SLO's CHEM 475 class. It simplifies the process of choosing restriction enzymes when performing diagnostic digests to determine the identity and orientation of an insert within a plasmid backbone. The user currently has to provide the data on their available restriction enzymes in a .csv format, but that may change in the future.
